@@ -5,6 +5,7 @@ Halo! Ini adalah repository GitHub pertama saya.
 ## Tentang Saya
 - Nama: uswatun hasanah
 - Program Studi: informatika
+- nama panggilan senyaman nya aja
 - gk tau bingung
 ## Tujuan
-Belajar menggunakan Git dan GitHub.
+kita tak pernah tau berapa lama kita diberi waktu
